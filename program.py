@@ -1,0 +1,6 @@
+print("Ahoj Pyladies!")
+print(5+6)
+print("5")
+print (5, 6, 7, "ahoj", 8.5)
+print(5*"ahoj")
+print("5" + "6")
